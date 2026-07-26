@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SIGESS 2026</title>
+  <link rel="stylesheet" href="/css/styles.css">
+  <link rel="stylesheet" href="/css/modulo-propuestas.css">
+</head>
+<body>
+  <section id="login-view" class="login-view">
+    <div class="login-shell">
+      <div class="login-brand">
+        <img src="/assets/logo_login.png" alt="SIGESS" class="login-logo">
+      </div>
+      <div class="login-panel">
+        <p class="eyebrow">SIGESS 2026</p>
+        <h1>Gestión de Propuestas de Líneas de Acción</h1>
+        <p class="lead">Herramienta para la gestión, validación y control documental de propuestas de líneas de acción territoriales.</p>
+        <div class="divider"></div>
+        <form id="login-form" novalidate>
+          <label for="usuario">Usuario</label>
+          <select id="usuario" required>
+            <option value="">Cargando usuarios...</option>
+          </select>
+          <label for="clave">Clave</label>
+          <input id="clave" type="password" autocomplete="current-password" placeholder="Ingrese su clave" required>
+          <button id="login-button" type="submit">INGRESAR</button>
+          <p id="login-message" class="message" role="alert"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <div id="app-view" class="app-view hidden">
+    <aside class="sidebar">
+      <div class="sidebar-brand">
+        <img src="/assets/logo_ess.png" alt="Estrategia Sembremos Seguridad">
+        <div><strong>SIGESS</strong><span>Gestión 2026</span></div>
+      </div>
+      <nav id="main-menu" class="main-menu">
+        <button data-module="inicio" class="menu-item active">Inicio</button>
+        <button data-module="propuestas" class="menu-item">Propuestas</button>
+        <button data-module="mejoras" class="menu-item">Mejorar propuesta</button>
+        <button data-module="documentos" class="menu-item">Documentos</button>
+        <button data-module="administracion" class="menu-item admin-only hidden">Administración</button>
+      </nav>
+      <button id="logout-button" class="logout-button">Cerrar sesión</button>
+    </aside>
+
+    <main class="content">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">Sistema institucional</p>
+          <h2 id="page-title">Inicio</h2>
+        </div>
+        <div class="user-box">
+          <strong id="user-name"></strong>
+          <span id="user-cargo"></span>
+          <small id="user-role"></small>
+        </div>
+      </header>
+
+      <section id="module-content" class="module-content"></section>
+    </main>
+  </div>
+
+  <script type="module" src="/js/app.js"></script>
+</body>
+</html>
